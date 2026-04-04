@@ -12,7 +12,7 @@ export default function Contact() {
 
         <div className="mb-16">
           <a
-            href="mailto:arjaydecio@gmail.com"
+            href="mailto:arjaydecio2004@gmail.com"
             className="
               inline-block px-14 py-5 rounded-2xl text-lg font-semibold
               bg-gradient-to-r from-teal-400 to-purple-500 text-white shadow-lg
@@ -20,7 +20,7 @@ export default function Contact() {
               transition-all duration-300
             "
           >
-            arjaydecio@gmail.com
+            arjaydecio2004@gmail.com
           </a>
         </div>
       </div>
