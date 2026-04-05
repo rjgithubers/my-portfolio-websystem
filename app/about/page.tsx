@@ -2,13 +2,16 @@ import { Download, Eye } from "lucide-react";
 
 export default function About() {
   return (
-    <section className="min-h-screen w-full py-24 px-6 
-                        bg-zinc-50 dark:bg-gradient-to-br dark:from-gray-950 dark:via-zinc-950 dark:to-black">
-      
+    <section
+      className="min-h-screen w-full py-24 px-6 
+                        bg-zinc-50 dark:bg-gradient-to-br dark:from-gray-950 dark:via-zinc-950 dark:to-black"
+    >
       <div className="max-w-7xl mx-auto">
         <div className="mb-24 text-center">
-          <h1 className="text-5xl md:text-7xl font-extrabold 
-                         text-zinc-900 dark:text-white tracking-tight">
+          <h1
+            className="text-5xl md:text-7xl font-extrabold 
+                         text-zinc-900 dark:text-white tracking-tight"
+          >
             Get to Know Me
           </h1>
 
@@ -27,15 +30,14 @@ export default function About() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-14 items-start relative">
-          {/* Decorative Blurs - Visible only in dark mode for better aesthetics */}
           <div className="absolute -top-10 -left-10 w-72 h-72 rounded-full bg-gradient-to-br from-indigo-600 to-purple-700 blur-3xl opacity-30 dark:opacity-30 hidden dark:block" />
           <div className="absolute bottom-0 -right-10 w-64 h-64 rounded-full bg-gradient-to-tr from-pink-600 to-rose-700 blur-3xl opacity-30 dark:opacity-30 hidden dark:block" />
 
-          {/* Who I Am Card */}
-          <div className="bg-white/80 dark:bg-gray-800/80 backdrop-blur-xl 
+          <div
+            className="bg-white/80 dark:bg-gray-800/80 backdrop-blur-xl 
                           border border-zinc-200 dark:border-gray-700 
-                          shadow-xl dark:shadow-2xl rounded-3xl p-10 md:p-14 relative z-10">
-            
+                          shadow-xl dark:shadow-2xl rounded-3xl p-10 md:p-14 relative z-10"
+          >
             <h2 className="text-3xl font-bold text-zinc-900 dark:text-white mb-6">
               Who I Am
             </h2>
@@ -60,12 +62,12 @@ export default function About() {
             </p>
           </div>
 
-          {/* Resume Card */}
-          <div className="bg-white/80 dark:bg-gray-800/80 backdrop-blur-xl 
+          <div
+            className="bg-white/80 dark:bg-gray-800/80 backdrop-blur-xl 
                           border border-zinc-200 dark:border-gray-700 
                           shadow-xl dark:shadow-2xl rounded-3xl p-10 md:p-14 
-                          flex flex-col items-center text-center relative z-10">
-            
+                          flex flex-col items-center text-center relative z-10"
+          >
             <h2 className="text-3xl font-bold text-zinc-900 dark:text-white mb-6">
               My Resume
             </h2>
@@ -109,11 +111,11 @@ export default function About() {
           </div>
         </div>
 
-        {/* Skills Section */}
-        <div className="mt-20 bg-white dark:bg-zinc-900/80 backdrop-blur-xl 
+        <div
+          className="mt-20 bg-white dark:bg-zinc-900/80 backdrop-blur-xl 
                         border border-zinc-200 dark:border-gray-700 
-                        shadow-xl rounded-3xl p-10 space-y-8">
-          
+                        shadow-xl rounded-3xl p-10 space-y-8"
+        >
           <h2 className="text-3xl font-bold text-zinc-900 dark:text-white">
             My Skills
           </h2>

@@ -4,29 +4,31 @@ export default function Home() {
   return (
     <div>
       <div className="flex justify-start items-center gap-20 h-screen px-40 mb-2">
-        {/* Glassmorphic Card - Works in Light & Dark */}
-        <div className="backdrop-blur-xl 
+        <div
+          className="backdrop-blur-xl 
                         bg-white/70 dark:bg-zinc-900/70 
                         border border-white/50 dark:border-white/10 
                         p-10 rounded-3xl shadow-2xl px-10 mt-20 mb-20 
-                        text-gray-900 dark:text-white">
-          
+                        text-gray-900 dark:text-white"
+        >
           <h1 className="text-5xl md:text-6xl font-extrabold leading-tight">
             Hi, I am
           </h1>
-          
+
           <span className="text-transparent text-5xl md:text-6xl font-extrabold bg-clip-text bg-gradient-to-r from-indigo-500 to-purple-500">
             Arjay Decio
           </span>
-          
-          <br /><br />
-          
+
+          <br />
+          <br />
+
           <span className="text-3xl md:text-5xl font-normal text-gray-700 dark:text-gray-300">
             Web Designer &amp; <br /> Developer
           </span>
-          
-          <br /><br />
-          
+
+          <br />
+          <br />
+
           <p className="text-lg md:text-xl text-gray-600 dark:text-gray-400 max-w-xl leading-relaxed">
             I build visually stunning and intuitive digital <br /> experiences —
             blending creativity, clean UI, <br /> and meaningful interaction.
@@ -45,7 +47,6 @@ export default function Home() {
           </a>
         </div>
 
-        {/* Profile Image */}
         <Image
           src="/Profile.jpg"
           alt="Profile"

@@ -18,12 +18,12 @@ export default function Header() {
   return (
     <header className="flex justify-between items-center px-5 bg-gray-200 dark:bg-gray-800 h-12 py-2 transition-colors">
       
-      {/* Logo */}
+     
       <Link href="/" className="font-bold text-black dark:text-white">
         My Portfolio
       </Link>
 
-      {/* Navigation */}
+    
       <nav>
         <ul className="flex gap-6 px-2 text-black dark:text-white">
           <li><Link href="/">Home</Link></li>
@@ -33,7 +33,7 @@ export default function Header() {
         </ul>
       </nav>
 
-      {/* Theme Toggle */}
+     
       <DropdownMenu>
       <DropdownMenuTrigger asChild>
         <Button variant="outline" size="icon">
